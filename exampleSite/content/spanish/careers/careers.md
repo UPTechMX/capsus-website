@@ -36,12 +36,16 @@ jobs:
           info_fullcontent: "Somos CAPSUS, una consultora en sustentabilidad enfocada en impulsar un crecimiento ambientalmente amigable, económicamente eficiente y socialmente justo en las ciudades y países en los que trabajamos. Confiamos en que el desarrollo sustentable de las empresas, ciudades y naciones garantiza una mejor calidad de vida. Por eso trabajamos con los sectores público y privado, a nivel nacional e internacional, en el desarrollo de herramientas e instrumentos para la toma de decisiones informadas que mejoren el desempeño ambiental, económico y social. \n\nSomos un equipo diverso, en el que convergen múltiples disciplinas como arquitectura, ingeniería química, física, energética, diseño de la información, urbanismo y desarrollo de software, por nombrar algunas. Nos enorgullece la naturaleza multidisciplinar del equipo y estamos en <b>búsqueda de personas que lo enriquezcan.</b>"
           info4:
             - info4_title: Vacantes
-              # info4_item:
-              # - info4_item_fulltitle: Ingeniería para apoyo en el seguimiento técnico de proyectos y acciones para prevenir y controlar la contaminación ambiental
-              #   info4_item_subtitle: ""
-              #   info4_item_title2: Estamos buscando una persona que se integren a nuestro equipo en la zona poniente de CDMX
-              #   info4_item_content: |
-              #     <h4>Consideraremos para el proceso de selección únicamente los CV que cuenten con los requisitos de esta vacante y que envíen la documentación solicitada.</h4>
+              info4_item:
+              - info4_item_fulltitle: Especialista en Comunicación Social (Sector Ambiental)
+                  info4_item_subtitle: Modalidad: Col. Anáhuac, Alcaldía Miguel Hidalgo, CDMX (modalidad presencial).
+                  info4_item_title2: Horario: De lunes a viernes de 9:00 a 18:00 horas (tiempo completo). |
+                  Sueldo: $23,697.81 pesos netos mensuales más Prestaciones de Ley
+                  Contrato: Por proyecto a 12 meses, iniciando en enero de 2027.  
+
+
+
+
                   
               #     #### Perfil:
               #     Buscamos una persona con título en licenciatura o ingeniería ambiental, química, energía, civil, mecánica, computación, informática o afines y comprometida con el desarrollo sustentable que apoye en dar soporte técnico en materia ambiental.
