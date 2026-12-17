@@ -37,14 +37,21 @@ jobs:
           info4:
             - info4_title: Vacantes
               info4_item:
-              - info4_item_fulltitle: Especialista en Comunicación Social (Sector Ambiental)
-                  info4_item_subtitle: Modalidad: Col. Anáhuac, Alcaldía Miguel Hidalgo, CDMX (modalidad presencial).
-                  info4_item_title2: Horario: De lunes a viernes de 9:00 a 18:00 horas (tiempo completo). |
-                      Sueldo: $23,697.81 pesos netos mensuales más Prestaciones de Ley. Por proyecto a 12 meses, iniciando en enero de 2027.  
+              - info4_item_fulltitle: "Especialista en Comunicación Social (Sector Ambiental)"
+                info4_item_subtitle: "Modalidad: Col. Anáhuac, Alcaldía Miguel Hidalgo, CDMX (modalidad presencial)."
+                info4_item_title2: "Horario: Lunes a viernes de 9:00 a 18:00 horas (tiempo completo)."
+                info4_item_content: |
+                  ¡Hola! Agradecemos tu interés en formar parte de CAPSUS.
 
+                  - **Posición:** Especialista en Comunicación Social (Sector Ambiental)
+                  - **Modalidad:** Col. Anáhuac, Alcaldía Miguel Hidalgo, CDMX (modalidad presencial).
+                  - **Horario:** Lunes a viernes de 9:00 a 18:00 horas (tiempo completo).
+                  - **Sueldo:** $23,697.81 pesos netos mensuales + Prestaciones de Ley
+                  - **Contrato:** Por proyecto a 12 meses, iniciando en enero de 2027.
 
-
-
+                  [Aplica aquí](https://docs.google.com/forms/d/e/1FAIpQLSdztfxToPhgykOVfWdAIysbuFaW-tHAfAHjT9SDQu89qdwD_Q/viewform).
+                info4_id: vac-1
+                info4_item_location: CDMX
                   
               #     #### Perfil:
               #     Buscamos una persona con título en licenciatura o ingeniería ambiental, química, energía, civil, mecánica, computación, informática o afines y comprometida con el desarrollo sustentable que apoye en dar soporte técnico en materia ambiental.
