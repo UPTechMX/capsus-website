@@ -40,7 +40,7 @@ jobs:
               - info4_item_fulltitle: Especialista en Comunicación Social (Sector Ambiental)
                   info4_item_subtitle: Modalidad: Col. Anáhuac, Alcaldía Miguel Hidalgo, CDMX (modalidad presencial).
                   info4_item_title2: Horario: De lunes a viernes de 9:00 a 18:00 horas (tiempo completo). |
-                  Sueldo: $23,697.81 pesos netos mensuales más Prestaciones de Ley. Por proyecto a 12 meses, iniciando en enero de 2027.  
+                      Sueldo: $23,697.81 pesos netos mensuales más Prestaciones de Ley. Por proyecto a 12 meses, iniciando en enero de 2027.  
 
 
 
